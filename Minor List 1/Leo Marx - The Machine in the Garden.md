@@ -18,15 +18,15 @@ A lot of my thinking has been unknowingly in line with Leo Marx's. His concept o
 
 **The Machine in the Garden**: This image means for L. Marx that by the middle of the 19th century, the machine has become a gateway to the "garden" ideal of effortless abundance and plenty. The rhetorical trend has been for the pastoral ideals to be used as a promise of what can be gained through industrialization and capitalism. But it is also the actual, good-faith attempt to reconcile the two poles, as in Emerson. Throughout we have the refusal of anachronism in thinking about the machine: many people were not necessarily linking machines and factories in their thinking, for example, which is now more or less impossible not to do. 
 
-*Main References
+##Main References
 
-	+ Nathaniel Hawthorne
-	+ The Tempest
-	+ Thomas Jefferson
-	+ Thomas Carlyle
-	+ Daniel Webster
-	+ Ralph Waldo Emerson
-	+ Henry David Thoreau
-	+ Herman Melville
-	+ Mark Twain
-	+ F. Scott Fitzgerald
++ Nathaniel Hawthorne
++ The Tempest
++ Thomas Jefferson
++ Thomas Carlyle
++ Daniel Webster
++ Ralph Waldo Emerson
++ Henry David Thoreau
++ Herman Melville
++ Mark Twain
++ F. Scott Fitzgerald
