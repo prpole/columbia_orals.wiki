@@ -1,3 +1,5 @@
+#Lists
+
 [Major List](Major List)
 
 [Minor List 1: Environmental Humanities](Minor List 1)
