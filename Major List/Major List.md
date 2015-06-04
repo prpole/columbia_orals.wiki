@@ -4,212 +4,212 @@
 
 ###American Fiction, 1890-1960
 
-#. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick.) 
+1. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick.) 
 
 ##Not Read
 
 ###American Fiction, 1890-1960
 
-#. Baldwin, James
+1. Baldwin, James
 
-	+ Notes from a Native Son, 1955
++ Notes from a Native Son, 1955
 
-#. Bellamy, Edward
+1. Bellamy, Edward
 
-	+ Looking Backward: 2000 - 1887, 1888
++ Looking Backward: 2000 - 1887, 1888
 
-#. Cather, Willa
+1. Cather, Willa
 
-	+ My Ántonia, 1918
-	+ The Professor’s House, 1925
-	+ Death Comes for the Archbishop, 1927
++ My Ántonia, 1918
++ The Professor’s House, 1925
++ Death Comes for the Archbishop, 1927
 
-#. Chesnutt, Charles W.
+1. Chesnutt, Charles W.
 
-	+ The Conjure Woman and Other Tales, 1899
-	+ The Marrow of Tradition, 1901
++ The Conjure Woman and Other Tales, 1899
++ The Marrow of Tradition, 1901
 
-#. Crane, Stephen
+1. Crane, Stephen
 
-	+ Maggie: Girl of the Streets, 1893
++ Maggie: Girl of the Streets, 1893
 
-#. Doctorow, E. L.
+1. Doctorow, E. L.
 
-	+ The Book of Daniel, 1971
-	+ Ragtime,1975
++ The Book of Daniel, 1971
++ Ragtime,1975
 
-#. Dos Passos, John
+1. Dos Passos, John
 
-	+ Manhattan Transfer, 1925
-	+ The 42nd Parallel (USA), 1930
-	+ 1919 (USA), 1932
-	+ The Big Money (USA), 1936
++ Manhattan Transfer, 1925
++ The 42nd Parallel (USA), 1930
++ 1919 (USA), 1932
++ The Big Money (USA), 1936
 
-#. Dreiser, Theodore
-	
-	+ Sister Carrie, 1900
-	+ The Financier, 1912
-	+ An American Tragedy, 1925
+1. Dreiser, Theodore
 
-#. DuBois, W.E.B.
++ Sister Carrie, 1900
++ The Financier, 1912
++ An American Tragedy, 1925
 
-	+ The Souls of Black Folk, 1903
+1. DuBois, W.E.B.
 
-#. Ellison, Ralph
++ The Souls of Black Folk, 1903
 
-	+ Invisible Man, 1952
+1. Ellison, Ralph
 
-#. Faulkner, William
++ Invisible Man, 1952
 
-	+ As I Lay Dying, 1930
-	+ The Sound and the Fury, 1929
-	+ Absalom, Absalom!, 1936
-	+ "The Bear" (Go Down, Moses version), 1942
+1. Faulkner, William
 
-#. Fitzgerald, F. Scott
++ As I Lay Dying, 1930
++ The Sound and the Fury, 1929
++ Absalom, Absalom!, 1936
++ "The Bear" (Go Down, Moses version), 1942
 
-	+ The Great Gatsby, 1925
+1. Fitzgerald, F. Scott
 
-#. Gilman, Charlotte Perkins
++ The Great Gatsby, 1925
 
-	+ Herland, 1915
-	+ "The Yellow Wallpaper," 1892
+1. Gilman, Charlotte Perkins
 
-#. Gold, Mike
++ Herland, 1915
++ "The Yellow Wallpaper," 1892
 
-	+ Jews Without Money, 1930
+1. Gold, Mike
 
-#. Hemingway, Ernest
++ Jews Without Money, 1930
 
-	+ The Sun Also Rises, 1926
-	+ In Our Time, 1925
+1. Hemingway, Ernest
 
-#. Hopkins, Pauline
++ The Sun Also Rises, 1926
++ In Our Time, 1925
 
-	+ Of One Blood, 1903
+1. Hopkins, Pauline
 
-#. Howells, William Dean
++ Of One Blood, 1903
 
-	+ The Rise of Silas Lapham, 1885
+1. Howells, William Dean
 
-#. Hurston, Zora Neale
++ The Rise of Silas Lapham, 1885
 
-	+ Their Eyes Were Watching God, 1937
+1. Hurston, Zora Neale
 
-#. James, Henry
++ Their Eyes Were Watching God, 1937
 
-	+ The American, 1877
-	+ The Portrait of a Lady (NY Ed), 1908
-	+ The Ambassadors, 1903
+1. James, Henry
 
-#. Jewett, Sarah Orne
-	
-	+ The Country of the Pointed Firs, 1896
++ The American, 1877
++ The Portrait of a Lady (NY Ed), 1908
++ The Ambassadors, 1903
 
-#. Johnson, James Weldon
+1. Jewett, Sarah Orne
 
-	+ The Autobiography of an Ex-Colored Man, 1912
++ The Country of the Pointed Firs, 1896
 
-#. Larsen, Nella
+1. Johnson, James Weldon
 
-	+ Passing, 1929
++ The Autobiography of an Ex-Colored Man, 1912
 
-#. McKay, Claude
+1. Larsen, Nella
 
-	+ Home to Harlem, 1928
++ Passing, 1929
 
-#. Norris, Frank
+1. McKay, Claude
 
-	+ McTeague: A Story of San Francisco, 1899
-	+ The Octopus: A Story of California, 1901
-	+ The Pit: A Story of Chicago, 1903
++ Home to Harlem, 1928
 
-#. O'Connor, Flannery
+1. Norris, Frank
 
-	+ A Good Man Is Hard to Find, 1955
++ McTeague: A Story of San Francisco, 1899
++ The Octopus: A Story of California, 1901
++ The Pit: A Story of Chicago, 1903
 
-#. Porter, Katherine Anne
+1. O'Connor, Flannery
 
-	+ The Old Order: Stories of the South, 1955
++ A Good Man Is Hard to Find, 1955
 
-#. Roth, Henry
+1. Porter, Katherine Anne
 
-	+ Call It Sleep, 1934
++ The Old Order: Stories of the South, 1955
 
-#. Stein, Gertrude
+1. Roth, Henry
 
-	+ The Autobiography of Alice B. Toklas, 1933
++ Call It Sleep, 1934
 
-#. Stein, Gertrude
+1. Stein, Gertrude
 
-	+ Three Lives, 1909
++ The Autobiography of Alice B. Toklas, 1933
 
-#. Steinbeck, John
+1. Stein, Gertrude
 
-	+ The Grapes of Wrath, 1939
++ Three Lives, 1909
 
-#. Toomer, Jean
+1. Steinbeck, John
 
-	+ Cane, 1923
++ The Grapes of Wrath, 1939
 
-#. Welty, Eudora
+1. Toomer, Jean
 
-	+ A Curtain of Green, 1941
++ Cane, 1923
 
-#. West, Nathanael
+1. Welty, Eudora
 
-	+ The Day of the Locust, 1939
++ A Curtain of Green, 1941
 
-#. Wharton, Edith
+1. West, Nathanael
 
-	+ The House of Mirth, 1905
-	+ The Age of Innocence, 1920
++ The Day of the Locust, 1939
 
-#. Wright, Richard
+1. Wharton, Edith
 
-	+ Native Son, 1940
-	+ Black Boy, 1945
++ The House of Mirth, 1905
++ The Age of Innocence, 1920
+
+1. Wright, Richard
+
++ Native Son, 1940
++ Black Boy, 1945
 
 ##Marx and Marxism
 
-#. Adorno, Theodor and Max Horkheimer
+1. Adorno, Theodor and Max Horkheimer
 
-	+ Dialectic of Enlightenment, 1947
++ Dialectic of Enlightenment, 1947
 
-#. Althusser, Louis
+1. Althusser, Louis
 
-	+ "Contradiction and Overdetermination," 1962
-	+ "Ideology and Ideological State Apparatus," 1970
++ "Contradiction and Overdetermination," 1962
++ "Ideology and Ideological State Apparatus," 1970
 
-#. Benjamin, Walter
+1. Benjamin, Walter
 
-	+ "Theses on the Philosophy of History," 1940
-	+ "The Work of Art in the Age of Mechanical Reproduction," 1936
++ "Theses on the Philosophy of History," 1940
++ "The Work of Art in the Age of Mechanical Reproduction," 1936
 
-#. Gramsci, Antonio
+1. Gramsci, Antonio
 
-	+ Selections from The Prison Notebooks, 1935
++ Selections from The Prison Notebooks, 1935
 
-#. Jameson, Frederic
+1. Jameson, Frederic
 
-	+ The Political Unconscious, 1982
-	+ Archaeologies of the Future, 2007
++ The Political Unconscious, 1982
++ Archaeologies of the Future, 2007
 
-#. Lukács, György
+1. Lukács, György
 
-	+ History and Class Consciousness, 1923
++ History and Class Consciousness, 1923
 
-#. Marx, Karl
+1. Marx, Karl
 
-	+ Economic and Philosophical Manuscripts of 1844, 1844
-	+ Capital (Vol. 1), 1867
-	+ Capital (Vol. 3, selections), 1894
++ Economic and Philosophical Manuscripts of 1844, 1844
++ Capital (Vol. 1), 1867
++ Capital (Vol. 3, selections), 1894
 
-#. Marx, Karl and Friedrich Engels
+1. Marx, Karl and Friedrich Engels
 
-	+ The German Ideology, 1846
-	+ The Communist Manifesto, 1848
++ The German Ideology, 1846
++ The Communist Manifesto, 1848
 
-#. Williams, Raymond
+1. Williams, Raymond
 
-	+ Marxism and Literature, 1971
++ Marxism and Literature, 1971
