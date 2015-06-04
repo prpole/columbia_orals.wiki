@@ -1,129 +1,129 @@
-#Major List: American Fiction and Industrial Society, 1890-1960
-
-##Read
-
-###American Fiction, 1890-1960
-
-1. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick.) 
-
-##Not Read
-
-###American Fiction, 1890-1960
-
-1. Baldwin, James
-..1. Notes from a Native Son, 1955
-1. Bellamy, Edward
-..1. Looking Backward: 2000 - 1887, 1888
-1. Cather, Willa
-..1. My Ántonia, 1918
-..1. The Professor’s House, 1925
-..1. Death Comes for the Archbishop, 1927
-1. Chesnutt, Charles W.
-..1. The Conjure Woman and Other Tales, 1899
-..1. The Marrow of Tradition, 1901
-1. Crane, Stephen
-..1. Maggie: Girl of the Streets, 1893
-1. Doctorow, E. L.
-..1. The Book of Daniel, 1971
-..1. Ragtime,1975
-1. Dos Passos, John
-..1. Manhattan Transfer, 1925
-..1. The 42nd Parallel (USA), 1930
-..1. 1919 (USA), 1932
-..1. The Big Money (USA), 1936
-1. Dreiser, Theodore
-..1. Sister Carrie, 1900
-..1. The Financier, 1912
-..1. An American Tragedy, 1925
-1. DuBois, W.E.B.
-..1. The Souls of Black Folk, 1903
-1. Ellison, Ralph
-..1. Invisible Man, 1952
-1. Faulkner, William
-..1. As I Lay Dying, 1930
-..1. The Sound and the Fury, 1929
-..1. Absalom, Absalom!, 1936
-..1. "The Bear" (Go Down, Moses version), 1942
-1. Fitzgerald, F. Scott
-..1. The Great Gatsby, 1925
-1. Gilman, Charlotte Perkins
-..1. Herland, 1915
-..1. "The Yellow Wallpaper," 1892
-1. Gold, Mike
-..1. Jews Without Money, 1930
-1. Hemingway, Ernest
-..1. The Sun Also Rises, 1926
-..1. In Our Time, 1925
-1. Hopkins, Pauline
-..1. Of One Blood, 1903
-1. Howells, William Dean
-..1. The Rise of Silas Lapham, 1885
-1. Hurston, Zora Neale
-..1. Their Eyes Were Watching God, 1937
-1. James, Henry
-..1. The American, 1877
-..1. The Portrait of a Lady (NY Ed), 1908
-..1. The Ambassadors, 1903
-1. Jewett, Sarah Orne
-..1. The Country of the Pointed Firs, 1896
-1. Johnson, James Weldon
-..1. The Autobiography of an Ex-Colored Man, 1912
-1. Larsen, Nella
-..1. Passing, 1929
-1. McKay, Claude
-..1. Home to Harlem, 1928
-1. Norris, Frank
-..1. McTeague: A Story of San Francisco, 1899
-..1. The Octopus: A Story of California, 1901
-..1. The Pit: A Story of Chicago, 1903
-1. O'Connor, Flannery
-..1. A Good Man Is Hard to Find, 1955
-1. Porter, Katherine Anne
-..1. The Old Order: Stories of the South, 1955
-1. Roth, Henry
-..1. Call It Sleep, 1934
-1. Stein, Gertrude
-..1. The Autobiography of Alice B. Toklas, 1933
-1. Stein, Gertrude
-..1. Three Lives, 1909
-1. Steinbeck, John
-..1. The Grapes of Wrath, 1939
-1. Toomer, Jean
-..1. Cane, 1923
-1. Welty, Eudora
-..1. A Curtain of Green, 1941
-1. West, Nathanael
-..1. The Day of the Locust, 1939
-1. Wharton, Edith
-..1. The House of Mirth, 1905
-..1. The Age of Innocence, 1920
-1. Wright, Richard
-..1. Native Son, 1940
-..1. Black Boy, 1945
-
-##Marx and Marxism
-
-1. Adorno, Theodor and Max Horkheimer
-..1. Dialectic of Enlightenment, 1947
-1. Althusser, Louis
-..1. "Contradiction and Overdetermination," 1962
-..1. "Ideology and Ideological State Apparatus," 1970
-1. Benjamin, Walter
-..1. "Theses on the Philosophy of History," 1940
-..1. "The Work of Art in the Age of Mechanical Reproduction," 1936
-1. Gramsci, Antonio
-..1. Selections from The Prison Notebooks, 1935
-1. Jameson, Frederic
-..1. The Political Unconscious, 1982
-..1. Archaeologies of the Future, 2007
-1. Lukács, György
-..1. History and Class Consciousness, 1923
-1. Marx, Karl
-..1. Economic and Philosophical Manuscripts of 1844, 1844
-..1. Capital (Vol. 1), 1867
-..1. Capital (Vol. 3, selections), 1894
-1. Marx, Karl and Friedrich Engels
-..1. The German Ideology, 1846
-..1. The Communist Manifesto, 1848
-1. Williams, Raymond
+#Major List: American Fiction and Industrial Society, 1890-1960  
+  
+##Read  
+  
+###American Fiction, 1890-1960  
+  
+1. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick.)   
+  
+##Not Read  
+  
+###American Fiction, 1890-1960  
+  
+1. Baldwin, James  
+..1. Notes from a Native Son, 1955  
+1. Bellamy, Edward  
+..1. Looking Backward: 2000 - 1887, 1888  
+1. Cather, Willa  
+..1. My Ántonia, 1918  
+..1. The Professor’s House, 1925  
+..1. Death Comes for the Archbishop, 1927  
+1. Chesnutt, Charles W.  
+..1. The Conjure Woman and Other Tales, 1899  
+..1. The Marrow of Tradition, 1901  
+1. Crane, Stephen  
+..1. Maggie: Girl of the Streets, 1893  
+1. Doctorow, E. L.  
+..1. The Book of Daniel, 1971  
+..1. Ragtime,1975  
+1. Dos Passos, John  
+..1. Manhattan Transfer, 1925  
+..1. The 42nd Parallel (USA), 1930  
+..1. 1919 (USA), 1932  
+..1. The Big Money (USA), 1936  
+1. Dreiser, Theodore  
+..1. Sister Carrie, 1900  
+..1. The Financier, 1912  
+..1. An American Tragedy, 1925  
+1. DuBois, W.E.B.  
+..1. The Souls of Black Folk, 1903  
+1. Ellison, Ralph  
+..1. Invisible Man, 1952  
+1. Faulkner, William  
+..1. As I Lay Dying, 1930  
+..1. The Sound and the Fury, 1929  
+..1. Absalom, Absalom!, 1936  
+..1. "The Bear" (Go Down, Moses version), 1942  
+1. Fitzgerald, F. Scott  
+..1. The Great Gatsby, 1925  
+1. Gilman, Charlotte Perkins  
+..1. Herland, 1915  
+..1. "The Yellow Wallpaper," 1892  
+1. Gold, Mike  
+..1. Jews Without Money, 1930  
+1. Hemingway, Ernest  
+..1. The Sun Also Rises, 1926  
+..1. In Our Time, 1925  
+1. Hopkins, Pauline  
+..1. Of One Blood, 1903  
+1. Howells, William Dean  
+..1. The Rise of Silas Lapham, 1885  
+1. Hurston, Zora Neale  
+..1. Their Eyes Were Watching God, 1937  
+1. James, Henry  
+..1. The American, 1877  
+..1. The Portrait of a Lady (NY Ed), 1908  
+..1. The Ambassadors, 1903  
+1. Jewett, Sarah Orne  
+..1. The Country of the Pointed Firs, 1896  
+1. Johnson, James Weldon  
+..1. The Autobiography of an Ex-Colored Man, 1912  
+1. Larsen, Nella  
+..1. Passing, 1929  
+1. McKay, Claude  
+..1. Home to Harlem, 1928  
+1. Norris, Frank  
+..1. McTeague: A Story of San Francisco, 1899  
+..1. The Octopus: A Story of California, 1901  
+..1. The Pit: A Story of Chicago, 1903  
+1. O'Connor, Flannery  
+..1. A Good Man Is Hard to Find, 1955  
+1. Porter, Katherine Anne  
+..1. The Old Order: Stories of the South, 1955  
+1. Roth, Henry  
+..1. Call It Sleep, 1934  
+1. Stein, Gertrude  
+..1. The Autobiography of Alice B. Toklas, 1933  
+1. Stein, Gertrude  
+..1. Three Lives, 1909  
+1. Steinbeck, John  
+..1. The Grapes of Wrath, 1939  
+1. Toomer, Jean  
+..1. Cane, 1923  
+1. Welty, Eudora  
+..1. A Curtain of Green, 1941  
+1. West, Nathanael  
+..1. The Day of the Locust, 1939  
+1. Wharton, Edith  
+..1. The House of Mirth, 1905  
+..1. The Age of Innocence, 1920  
+1. Wright, Richard  
+..1. Native Son, 1940  
+..1. Black Boy, 1945  
+  
+##Marx and Marxism  
+  
+1. Adorno, Theodor and Max Horkheimer  
+..1. Dialectic of Enlightenment, 1947  
+1. Althusser, Louis  
+..1. "Contradiction and Overdetermination," 1962  
+..1. "Ideology and Ideological State Apparatus," 1970  
+1. Benjamin, Walter  
+..1. "Theses on the Philosophy of History," 1940  
+..1. "The Work of Art in the Age of Mechanical Reproduction," 1936  
+1. Gramsci, Antonio  
+..1. Selections from The Prison Notebooks, 1935  
+1. Jameson, Frederic  
+..1. The Political Unconscious, 1982  
+..1. Archaeologies of the Future, 2007  
+1. Lukács, György  
+..1. History and Class Consciousness, 1923  
+1. Marx, Karl  
+..1. Economic and Philosophical Manuscripts of 1844, 1844  
+..1. Capital (Vol. 1), 1867  
+..1. Capital (Vol. 3, selections), 1894  
+1. Marx, Karl and Friedrich Engels  
+..1. The German Ideology, 1846  
+..1. The Communist Manifesto, 1848  
+1. Williams, Raymond  
 ..1. Marxism and Literature, 1971
