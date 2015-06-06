@@ -4,7 +4,7 @@
 
 ###Marxist Environmentalisms
 
-1. [2000. Bellamy Foster, John. Marx's Ecology](2000. Bellamy Foster, John. Marx's Ecology)
+1. [2000. Foster, John Bellamy. Marx's Ecology](2000. Foster, John Bellamy. Marx's Ecology)
 
 ###Newer Ecocriticisms (And Some Classics)
 
