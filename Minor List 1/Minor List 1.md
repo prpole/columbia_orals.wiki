@@ -4,6 +4,8 @@
 
 ###Marxist Environmentalisms
 
+1. [2000. Bellamy Foster, John. Marx's Ecology](2000. Bellamy Foster, John. Marx's Ecology)
+
 ###Newer Ecocriticisms (And Some Classics)
 
 1. [1964. Marx, Leo. The Machine in the Garden](1964. Marx, Leo. The Machine in the Garden)
@@ -12,8 +14,6 @@
 
 ###Marxist Environmentalisms
 
-1. Bellamy Foster, John
-  1. Marx's Ecology, 2000 (B)
 1. Burkett, Paul
   1. Marx and Nature: A Red and Green Perspective, 1999
 1. Harvey,David
