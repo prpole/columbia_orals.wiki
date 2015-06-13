@@ -8,6 +8,8 @@
 
 ###Newer Ecocriticisms (And Some Classics)
 
+1. [1962. Carson, Rachel. Silent Spring](1962. Carson, Rachel. Silent Spring)
+
 1. [1964. Marx, Leo. The Machine in the Garden](1964. Marx, Leo. The Machine in the Garden)
 
 ##Not Read
