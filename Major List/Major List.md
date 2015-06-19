@@ -5,6 +5,8 @@
 ###American Fiction, 1890-1960  
   
 1. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick)   
+2. [1879. James, Henry. The American.](1879. James, Henry. The American)
+3. [1885. Howells, William Dean. The Rise of Silas Lapham.](1885. Howells, William Dean. The Rise of Silas Lapham)
 
 ###Marx and Marxism
   
@@ -58,12 +60,9 @@
   1. In Our Time, 1925  
 1. Hopkins, Pauline  
   1. Of One Blood, 1903  
-1. Howells, William Dean  
-  1. The Rise of Silas Lapham, 1885  
 1. Hurston, Zora Neale  
   1. Their Eyes Were Watching God, 1937  
 1. James, Henry  
-  1. The American, 1877  
   1. The Portrait of a Lady (NY Ed), 1908  
   1. The Ambassadors, 1903  
 1. Jewett, Sarah Orne  
