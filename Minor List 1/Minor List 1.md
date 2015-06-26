@@ -12,6 +12,9 @@
 
 1. [1964. Marx, Leo. The Machine in the Garden](1964. Marx, Leo. The Machine in the Garden)
 
+1. [2005. Buell, Lawrence. The Future of Environmental Criticism](2005. Buell,
+   Lawrence. The Future of Environmental Criticism)
+
 ##Not Read
 
 ###Marxist Environmentalisms
@@ -43,10 +46,6 @@
   1. Wasted Lives, 2004
 1. Bennett, Jane
   1. Vibrant Matter: A Political Ecology of Things, 2010
-1. Buell, Lawrence
-  1. The Future of Environmental Criticism, 2009
-1. Carson, Rachel
-  1. Silent Spring, 1962
 1. Grove, Richard
   1. Green Imperialism: Colonial Expansion, Tropical IslandEdens and the Origins of Environmentalism, 1995
 1. Guha, Ramachandra and Joan Martínez Alier
