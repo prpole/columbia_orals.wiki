@@ -7,6 +7,8 @@
 1. [1867. Alger, Horatio. Ragged Dick.](1867. Alger, Horatio. Ragged Dick)   
 2. [1879. James, Henry. The American.](1879. James, Henry. The American)
 3. [1885. Howells, William Dean. The Rise of Silas Lapham.](1885. Howells, William Dean. The Rise of Silas Lapham)
+4. [1888. Bellamy, Edward. Looking Backward 2000-1887.](1888. Bellamy, Edward.
+   Looking Backward 2000-1887)
 
 ###Marx and Marxism
   
@@ -16,8 +18,6 @@
   
 1. Baldwin, James  
   1. Notes from a Native Son, 1955  
-1. Bellamy, Edward  
-  1. Looking Backward: 2000 - 1887, 1888  
 1. Cather, Willa  
   1. My Ántonia, 1918  
   1. The Professor’s House, 1925  
