@@ -9,6 +9,10 @@
 3. [1885. Howells, William Dean. The Rise of Silas Lapham.](1885. Howells, William Dean. The Rise of Silas Lapham)
 4. [1888. Bellamy, Edward. Looking Backward 2000-1887.](1888. Bellamy, Edward.
    Looking Backward 2000-1887)
+5. [1893. Crane, Stephen. Maggie: A Girl of the Streets.](1893. Crane, Stephen.
+   Maggie: A Girl of the Streets)
+6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
+   Orne. The Country of Pointed Firs)
 
 ###Marx and Marxism
   
@@ -25,8 +29,6 @@
 1. Chesnutt, Charles W.  
   1. The Conjure Woman and Other Tales, 1899  
   1. The Marrow of Tradition, 1901  
-1. Crane, Stephen  
-  1. Maggie: Girl of the Streets, 1893  
 1. Doctorow, E. L.  
   1. The Book of Daniel, 1971  
   1. Ragtime,1975  
@@ -65,8 +67,6 @@
 1. James, Henry  
   1. The Portrait of a Lady (NY Ed), 1908  
   1. The Ambassadors, 1903  
-1. Jewett, Sarah Orne  
-  1. The Country of the Pointed Firs, 1896  
 1. Johnson, James Weldon  
   1. The Autobiography of an Ex-Colored Man, 1912  
 1. Larsen, Nella  
