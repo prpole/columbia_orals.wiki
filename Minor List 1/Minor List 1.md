@@ -15,6 +15,9 @@
 1. [2005. Buell, Lawrence. The Future of Environmental Criticism](2005. Buell,
    Lawrence. The Future of Environmental Criticism)
 
+1. [1992. Merchant, Carolyn. Radical Ecologies](1992. Merchant, Carolyn.
+   Radical Ecologies)
+
 ##Not Read
 
 ###Marxist Environmentalisms
@@ -56,8 +59,6 @@
   1. Politics of Nature: How to Bring the Sciences intoDemocracy, 2004
 1. LeMenager, Stephanie
   1. Living Oil, 2014
-1. Merchant, Carolyn
-  1. Radical Ecology: The Search for a Livable World, 1992
 1. Morton, Timothy
   1. Ecology without Nature, 2007
 1. Nixon, Rob
