@@ -13,6 +13,7 @@
    Maggie: A Girl of the Streets)
 6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
    Orne. The Country of Pointed Firs)
+7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
 
 ###Marx and Marxism
   
@@ -74,7 +75,6 @@
 1. McKay, Claude  
   1. Home to Harlem, 1928  
 1. Norris, Frank  
-  1. McTeague: A Story of San Francisco, 1899  
   1. The Octopus: A Story of California, 1901  
   1. The Pit: A Story of Chicago, 1903  
 1. O'Connor, Flannery  
