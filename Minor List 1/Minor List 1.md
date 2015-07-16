@@ -12,11 +12,14 @@
 
 1. [1964. Marx, Leo. The Machine in the Garden](1964. Marx, Leo. The Machine in the Garden)
 
+1. [1992. Merchant, Carolyn. Radical Ecologies](1992. Merchant, Carolyn.
+   Radical Ecologies)
+
 1. [2005. Buell, Lawrence. The Future of Environmental Criticism](2005. Buell,
    Lawrence. The Future of Environmental Criticism)
 
-1. [1992. Merchant, Carolyn. Radical Ecologies](1992. Merchant, Carolyn.
-   Radical Ecologies)
+1. [2014. LeMenager, Stephanie. Living Oil](2014. LeMenager, Stephanie. Living
+   Oil)
 
 ##Not Read
 
@@ -57,8 +60,6 @@
   1. This Changes Everything, 2014
 1. Latour, Bruno
   1. Politics of Nature: How to Bring the Sciences intoDemocracy, 2004
-1. LeMenager, Stephanie
-  1. Living Oil, 2014
 1. Morton, Timothy
   1. Ecology without Nature, 2007
 1. Nixon, Rob
