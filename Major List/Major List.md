@@ -14,7 +14,7 @@
 6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
    Orne. The Country of Pointed Firs)
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
-8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. McTeague)
+8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
 
 ###Marx and Marxism
   
