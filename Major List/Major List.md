@@ -15,6 +15,7 @@
    Orne. The Country of Pointed Firs)
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
 8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
+9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
 
 ###Marx and Marxism
   
@@ -62,8 +63,6 @@
 1. Hemingway, Ernest  
   1. The Sun Also Rises, 1926  
   1. In Our Time, 1925  
-1. Hopkins, Pauline  
-  1. Of One Blood, 1903  
 1. Hurston, Zora Neale  
   1. Their Eyes Were Watching God, 1937  
 1. James, Henry  
