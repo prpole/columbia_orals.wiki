@@ -15,6 +15,10 @@
 1. [1992. Merchant, Carolyn. Radical Ecologies](1992. Merchant, Carolyn.
    Radical Ecologies)
 
+1. [1997. Guha, Ramachandra and Juan Martinez-Alier. Varieties of
+Environmentalism](1997. Guha, Ramachandra and Juan Martinez-Alier. Varieties of
+Environmentalism)
+
 1. [2005. Buell, Lawrence. The Future of Environmental Criticism](2005. Buell,
    Lawrence. The Future of Environmental Criticism)
 
@@ -54,8 +58,6 @@
   1. Vibrant Matter: A Political Ecology of Things, 2010
 1. Grove, Richard
   1. Green Imperialism: Colonial Expansion, Tropical IslandEdens and the Origins of Environmentalism, 1995
-1. Guha, Ramachandra and Joan Martínez Alier
-  1. Varieties of Environmentalism, 1997
 1. Klein, Naomi
   1. This Changes Everything, 2014
 1. Latour, Bruno
