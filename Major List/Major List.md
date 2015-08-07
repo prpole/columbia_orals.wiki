@@ -15,6 +15,7 @@
    Orne. The Country of Pointed Firs)
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
 8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
+8. [1903. Norris, Frank. The Pit: A Story of Chicago](1903. Norris, Frank. The Pit: A Story of Chicago)
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
 
 ###Marx and Marxism
@@ -74,8 +75,6 @@
   1. Passing, 1929  
 1. McKay, Claude  
   1. Home to Harlem, 1928  
-1. Norris, Frank  
-  1. The Pit: A Story of Chicago, 1903  
 1. O'Connor, Flannery  
   1. A Good Man Is Hard to Find, 1955  
 1. Porter, Katherine Anne  
