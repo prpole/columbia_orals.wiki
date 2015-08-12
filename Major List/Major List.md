@@ -17,6 +17,8 @@
 8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
 8. [1903. Norris, Frank. The Pit: A Story of Chicago](1903. Norris, Frank. The Pit: A Story of Chicago)
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
+10. [1912. Johnson, James Weldon. The Autobiography of an Ex-Colored
+Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
 
 ###Marx and Marxism
   
@@ -69,8 +71,6 @@
 1. James, Henry  
   1. The Portrait of a Lady (NY Ed), 1908  
   1. The Ambassadors, 1903  
-1. Johnson, James Weldon  
-  1. The Autobiography of an Ex-Colored Man, 1912  
 1. Larsen, Nella  
   1. Passing, 1929  
 1. McKay, Claude  
