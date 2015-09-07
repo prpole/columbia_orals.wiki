@@ -22,6 +22,9 @@ Environmentalism)
 1. [2005. Buell, Lawrence. The Future of Environmental Criticism](2005. Buell,
    Lawrence. The Future of Environmental Criticism)
 
+1. [2014. Klein, Naomi. This Changes Everything](2014. Klein, Naomi. This
+Changes Everything)
+
 1. [2014. LeMenager, Stephanie. Living Oil](2014. LeMenager, Stephanie. Living
    Oil)
 
