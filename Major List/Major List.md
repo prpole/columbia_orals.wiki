@@ -19,6 +19,9 @@
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
 10. [1912. Johnson, James Weldon. The Autobiography of an Ex-Colored
 Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
+11. [1918. Cather, Willa. My Antonia.](1918. Cather, Willa. My Antonia)
+12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
+of Innocence)
 
 ###Marx and Marxism
   
@@ -29,7 +32,6 @@ Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
 1. Baldwin, James  
   1. Notes from a Native Son, 1955  
 1. Cather, Willa  
-  1. My Ántonia, 1918  
   1. The Professor’s House, 1925  
   1. Death Comes for the Archbishop, 1927  
 1. Chesnutt, Charles W.  
@@ -95,7 +97,6 @@ Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
   1. The Day of the Locust, 1939  
 1. Wharton, Edith  
   1. The House of Mirth, 1905  
-  1. The Age of Innocence, 1920  
 1. Wright, Richard  
   1. Native Son, 1940  
   1. Black Boy, 1945  
