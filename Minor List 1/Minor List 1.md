@@ -4,6 +4,8 @@
 
 ###Marxist Environmentalisms
 
+1. [1999. Burkett, Paul. Marx and Nature](1999. Burkett, Paul. Marx and Nature)
+
 1. [2000. Foster, John Bellamy. Marx's Ecology](2000. Foster, John Bellamy. Marx's Ecology)
 
 ###Newer Ecocriticisms (And Some Classics)
@@ -32,8 +34,6 @@ Changes Everything)
 
 ###Marxist Environmentalisms
 
-1. Burkett, Paul
-  1. Marx and Nature: A Red and Green Perspective, 1999
 1. Harvey,David
   1. The Limits to Capital, 1982 (B)
   1. Justice, Nature, and the Geography of Difference, 1996
