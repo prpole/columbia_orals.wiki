@@ -15,6 +15,8 @@
    Orne. The Country of Pointed Firs)
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
 8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
+8. [1901. Chesnutt, Charles W. The Marrow of Tradition.](1901. Chesnutt,
+Charles W. The Marrow of Tradition)
 8. [1903. Norris, Frank. The Pit: A Story of Chicago](1903. Norris, Frank. The Pit: A Story of Chicago)
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
 10. [1912. Johnson, James Weldon. The Autobiography of an Ex-Colored
@@ -22,6 +24,8 @@ Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
 11. [1918. Cather, Willa. My Antonia.](1918. Cather, Willa. My Antonia)
 12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
 of Innocence)
+13. [1925. Hemingway, Ernest. In Our Time.](1925. Hemingway, Ernest. In Our
+Time)
 
 ###Marx and Marxism
   
@@ -36,7 +40,6 @@ of Innocence)
   1. Death Comes for the Archbishop, 1927  
 1. Chesnutt, Charles W.  
   1. The Conjure Woman and Other Tales, 1899  
-  1. The Marrow of Tradition, 1901  
 1. Doctorow, E. L.  
   1. The Book of Daniel, 1971  
   1. Ragtime,1975  
@@ -67,7 +70,6 @@ of Innocence)
   1. Jews Without Money, 1930  
 1. Hemingway, Ernest  
   1. The Sun Also Rises, 1926  
-  1. In Our Time, 1925  
 1. Hurston, Zora Neale  
   1. Their Eyes Were Watching God, 1937  
 1. James, Henry  
