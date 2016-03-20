@@ -43,6 +43,8 @@ Perkins. Herland)
 12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
 of Innocence)
 1. [1923. Toomer, Jean. Cane.](1923. Toomer, Jean. Cane)
+1. [1925. Cather, Willa. The Professors House.](1925. Cather, Willa. The
+Professors House)
 1. [1925. Dos Passos, John. Manhattan Transfer.](1925. Dos Passos, John.
 Manhattan Transfer)
 13. [1925. Hemingway, Ernest. In Our Time.](1925. Hemingway, Ernest. In Our
