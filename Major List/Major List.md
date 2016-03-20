@@ -35,11 +35,15 @@ Portrait of a Lady)
 Financier)
 10. [1912. Johnson, James Weldon. The Autobiography of an Ex-Colored
 Man.](1912. Johnson, James Weldon. The Autobiography of an Ex-Colored Man.)
+10. [1915. Gilman, Charlotte Perkins. Herland.](1915. Gilman, Charlotte
+Perkins. Herland)
 11. [1918. Cather, Willa. My Antonia.](1918. Cather, Willa. My Antonia)
 12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
 of Innocence)
 13. [1925. Hemingway, Ernest. In Our Time.](1925. Hemingway, Ernest. In Our
 Time)
+1. [1955. Baldwin, James. Notes of a Native Son.](1955. Baldwin, James. Notes
+of a Native Son)
 
 ###Marx and Marxism
   
@@ -51,9 +55,7 @@ Time)
   1. Notes from a Native Son, 1955  
 1. Cather, Willa  
   1. The Professor’s House, 1925  
-  1. Death Comes for the Archbishop, 1927  
 1. Doctorow, E. L.  
-  1. The Book of Daniel, 1971  
   1. Ragtime,1975  
 1. Dos Passos, John  
   1. Manhattan Transfer, 1925  
