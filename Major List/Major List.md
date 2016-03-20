@@ -40,8 +40,17 @@ Perkins. Herland)
 11. [1918. Cather, Willa. My Antonia.](1918. Cather, Willa. My Antonia)
 12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
 of Innocence)
+1. [1925. Dos Passos, John. Manhattan Transfer.](1925. Dos Passos, John.
+Manhattan Transfer)
 13. [1925. Hemingway, Ernest. In Our Time.](1925. Hemingway, Ernest. In Our
 Time)
+1. [1925. Dreiser, Theodore. An American Tragedy.](1925. Dreiser, Theodore. An
+American Tragedy)
+1. [1927. Cather, Willa. Death Comes for the Archbishop.](1927. Cather, Willa.
+Death Comes for the Archbishop)
+1. [1928. McKay, Claude. Home to Harlem.](1928. McKay, Claude. Home to Harlem)
+1. [1934. Roth, Henry. Call it Sleep](1934. Roth, Henry. Call it Sleep)
+1. [1952. Ellison, Ralph. Invisible Man.](1952. Ellison, Ralph. Invisible Man)
 1. [1955. Baldwin, James. Notes of a Native Son.](1955. Baldwin, James. Notes
 of a Native Son)
 
@@ -51,24 +60,12 @@ of a Native Son)
   
 ###American Fiction, 1890-1960  
   
-1. Baldwin, James  
-  1. Notes from a Native Son, 1955  
 1. Cather, Willa  
   1. The Professor’s House, 1925  
 1. Doctorow, E. L.  
   1. Ragtime,1975  
 1. Dos Passos, John  
-  1. Manhattan Transfer, 1925  
   1. The 42nd Parallel (USA), 1930  
-  1. 1919 (USA), 1932  
-  1. The Big Money (USA), 1936  
-1. Dreiser, Theodore  
-  1. Sister Carrie, 1900  
-  1. An American Tragedy, 1925  
-1. DuBois, W.E.B.  
-  1. The Souls of Black Folk, 1903  
-1. Ellison, Ralph  
-  1. Invisible Man, 1952  
 1. Faulkner, William  
   1. As I Lay Dying, 1930  
   1. The Sound and the Fury, 1929  
@@ -76,9 +73,6 @@ of a Native Son)
   1. "The Bear" (Go Down, Moses version), 1942  
 1. Fitzgerald, F. Scott  
   1. The Great Gatsby, 1925  
-1. Gilman, Charlotte Perkins  
-  1. Herland, 1915  
-  1. "The Yellow Wallpaper," 1892  
 1. Gold, Mike  
   1. Jews Without Money, 1930  
 1. Hemingway, Ernest  
@@ -89,16 +83,8 @@ of a Native Son)
   1. The Ambassadors, 1903  
 1. Larsen, Nella  
   1. Passing, 1929  
-1. McKay, Claude  
-  1. Home to Harlem, 1928  
 1. O'Connor, Flannery  
   1. A Good Man Is Hard to Find, 1955  
-1. Porter, Katherine Anne  
-  1. The Old Order: Stories of the South, 1955  
-1. Roth, Henry  
-  1. Call It Sleep, 1934  
-1. Stein, Gertrude  
-  1. The Autobiography of Alice B. Toklas, 1933  
 1. Stein, Gertrude  
   1. Three Lives, 1909  
 1. Steinbeck, John  
