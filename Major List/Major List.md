@@ -32,6 +32,7 @@ Souls of Black Folk)
 of Mirth)
 9. [1908. James, Henry. The Portrait of a Lady.(NY Ed)](1908. James, Henry. The
 Portrait of a Lady)
+1. [1909. Stein, Gertrude. Three Lives.](1909. Stein, Gertrude. Three Lives)
 9. [1912. Dreiser, Theodore. The Financier.](1912. Dreiser, Theodore. The
 Financier)
 10. [1912. Johnson, James Weldon. The Autobiography of an Ex-Colored
