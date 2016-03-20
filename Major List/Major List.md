@@ -9,17 +9,23 @@
 3. [1885. Howells, William Dean. The Rise of Silas Lapham.](1885. Howells, William Dean. The Rise of Silas Lapham)
 4. [1888. Bellamy, Edward. Looking Backward 2000-1887.](1888. Bellamy, Edward.
    Looking Backward 2000-1887)
+1. [1892. Gilman, Charlotte Perkins. The Yellow Wallpaper.](1892. Gilman,
+Charlotte Perkins. The Yellow Wallpaper)
 5. [1893. Crane, Stephen. Maggie: A Girl of the Streets.](1893. Crane, Stephen.
    Maggie: A Girl of the Streets)
 6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
    Orne. The Country of Pointed Firs)
-7. [1899. Chesnutt, Charles W. Conjure Tales](1899. Chesnutt, Charles W.
+7. [1899. Chesnutt, Charles W. Conjure Tales.](1899. Chesnutt, Charles W.
 Conjure Tales] 
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
+1. [1900. Dreiser, Theodore. Sister Carrie.](1900. Dreiser, Theodore. Sister
+Carrie)
 8. [1901. Norris, Frank. The Octopus.](1901. Norris, Frank. The Octopus)
 8. [1901. Chesnutt, Charles W. The Marrow of Tradition.](1901. Chesnutt,
 Charles W. The Marrow of Tradition)
-8. [1903. Norris, Frank. The Pit](1903. Norris, Frank. The Pit)
+8. [1903. DuBois, W.E.B. The Souls of Black Folk.](1903. DuBois, W.E.B. The
+Souls of Black Folk)
+8. [1903. Norris, Frank. The Pit.](1903. Norris, Frank. The Pit)
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
 9. [1905. Wharton, Edith. The House of Mirth.](1905. Wharton, Edith. The House
 of Mirth)
