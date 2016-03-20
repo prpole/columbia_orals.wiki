@@ -11,8 +11,8 @@
    Looking Backward 2000-1887)
 1. [1892. Gilman, Charlotte Perkins. The Yellow Wallpaper.](1892. Gilman,
 Charlotte Perkins. The Yellow Wallpaper)
-5. [1893. Crane, Stephen. Maggie - A Girl of the Streets.](1893. Crane, Stephen.
-   Maggie - A Girl of the Streets)
+5. [1893. Crane, Stephen. Maggie A Girl of the Streets.](1893. Crane, Stephen.
+   Maggie A Girl of the Streets)
 6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
    Orne. The Country of Pointed Firs)
 7. [1899. Chesnutt, Charles W. Conjure Tales.](1899. Chesnutt, Charles W.
