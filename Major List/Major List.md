@@ -42,6 +42,7 @@ Perkins. Herland)
 11. [1918. Cather, Willa. My Antonia.](1918. Cather, Willa. My Antonia)
 12. [1920. Wharton, Edith. The Age of Innocence.](1920. Wharton, Edith. The Age
 of Innocence)
+1. [1923. Toomer, Jean. Cane.](1923. Toomer, Jean. Cane)
 1. [1925. Dos Passos, John. Manhattan Transfer.](1925. Dos Passos, John.
 Manhattan Transfer)
 13. [1925. Hemingway, Ernest. In Our Time.](1925. Hemingway, Ernest. In Our
@@ -87,12 +88,8 @@ of a Native Son)
   1. Passing, 1929  
 1. O'Connor, Flannery  
   1. A Good Man Is Hard to Find, 1955  
-1. Stein, Gertrude  
-  1. Three Lives, 1909  
 1. Steinbeck, John  
   1. The Grapes of Wrath, 1939  
-1. Toomer, Jean  
-  1. Cane, 1923  
 1. Welty, Eudora  
   1. A Curtain of Green, 1941  
 1. West, Nathanael  
