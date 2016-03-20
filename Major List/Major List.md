@@ -25,8 +25,9 @@ Carrie)
 Charles W. The Marrow of Tradition)
 8. [1903. DuBois, W.E.B. The Souls of Black Folk.](1903. DuBois, W.E.B. The
 Souls of Black Folk)
-8. [1903. Norris, Frank. The Pit.](1903. Norris, Frank. The Pit)
 9. [1903. Hopkins, Pauline. Of One Blood.](1903. Hopkins, Pauline. Of One Blood)
+1. [1903. James, Henry. The Ambassadors.](1903. James, Henry. The Ambassadors)
+8. [1903. Norris, Frank. The Pit.](1903. Norris, Frank. The Pit)
 9. [1905. Wharton, Edith. The House of Mirth.](1905. Wharton, Edith. The House
 of Mirth)
 9. [1908. James, Henry. The Portrait of a Lady.(NY Ed)](1908. James, Henry. The
