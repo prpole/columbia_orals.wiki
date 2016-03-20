@@ -16,7 +16,7 @@ Charlotte Perkins. The Yellow Wallpaper)
 6. [1896. Jewett, Sarah Orne. The Country of Pointed Firs.](1896. Jewett, Sarah
    Orne. The Country of Pointed Firs)
 7. [1899. Chesnutt, Charles W. Conjure Tales.](1899. Chesnutt, Charles W.
-Conjure Tales] 
+Conjure Tales)
 7. [1899. Norris, Frank. McTeague.](1899. Norris, Frank. McTeague)
 1. [1900. Dreiser, Theodore. Sister Carrie.](1900. Dreiser, Theodore. Sister
 Carrie)
