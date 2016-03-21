@@ -51,6 +51,8 @@ Manhattan Transfer)
 Time)
 1. [1925. Dreiser, Theodore. An American Tragedy.](1925. Dreiser, Theodore. An
 American Tragedy)
+1. [1926. Hemingway, Ernest. The Sun Also Rises.](1926. Hemingway, Ernest. The
+Sun Also Rises)
 1. [1927. Cather, Willa. Death Comes for the Archbishop.](1927. Cather, Willa.
 Death Comes for the Archbishop)
 1. [1928. McKay, Claude. Home to Harlem.](1928. McKay, Claude. Home to Harlem)
@@ -80,8 +82,6 @@ of a Native Son)
   1. The Great Gatsby, 1925  
 1. Gold, Mike  
   1. Jews Without Money, 1930  
-1. Hemingway, Ernest  
-  1. The Sun Also Rises, 1926  
 1. Hurston, Zora Neale  
   1. Their Eyes Were Watching God, 1937  
 1. James, Henry  
