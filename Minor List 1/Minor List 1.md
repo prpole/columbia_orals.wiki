@@ -17,6 +17,10 @@
 1. [1992. Merchant, Carolyn. Radical Ecologies](1992. Merchant, Carolyn.
    Radical Ecologies)
 
+1. [1996. Harvey, David. Justice, Nature, and the Geography of
+Difference.](1996. Harvey, David. Justice, Nature, and the Geography of
+Difference)
+
 1. [1997. Guha, Ramachandra and Juan Martinez-Alier. Varieties of
 Environmentalism](1997. Guha, Ramachandra and Juan Martinez-Alier. Varieties of
 Environmentalism)
